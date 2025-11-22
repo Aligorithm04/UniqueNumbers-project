@@ -85,3 +85,22 @@ def main():
 
 if name == "main":
     main()
+
+
+
+
+
+
+
+
+
+
+
+
+
+    list_delete(l,x)
+        if x.prev != nil 
+            x.prev.next = x.next
+        else l.head = x.next
+        if x.next != Nil 
+            x.next.prev = x.prev
